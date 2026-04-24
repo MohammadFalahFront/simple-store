@@ -1,0 +1,322 @@
+[
+    {
+        "id": 1,
+        "brand": "Urban Style",
+        "title": "Classic White T-Shirt",
+        "description": "Premium cotton t-shirt with a modern fit. Perfect for everyday wear.",
+        "price": 29.99,
+        "stock": false,
+        "image": "./images/product-1.jpeg",
+        "category": "T-shirts"
+    },
+    {
+        "id": 2,
+        "brand": "Polo Club",
+        "title": "Navy Blue Polo",
+        "description": "Elegant polo shirt made from breathable fabric for superior comfort.",
+        "price": 45.50,
+        "stock": true,
+        "image": "./images/product-2.jpeg",
+        "category": "T-shirts"
+    },
+    {
+        "id": 3,
+        "brand": "Denim Co",
+        "title": "Vintage Denim Jacket",
+        "description": "Rugged and stylish denim jacket with a classic vintage wash.",
+        "price": 89.99,
+        "stock": true,
+        "image": "./images/product-3.jpeg",
+        "category": "jackets"
+    },
+    {
+        "id": 4,
+        "brand": "Slim Fit",
+        "title": "Black Slim Jeans",
+        "description": "Stretchable slim fit jeans that offer both style and flexibility.",
+        "price": 55.00,
+        "stock": true,
+        "image": "./images/product-4.jpeg",
+        "category": "T-shirts"
+    },
+    {
+        "id": 5,
+        "brand": "Street Vibes",
+        "title": "Oversized Hoodie",
+        "description": "Comfortable oversized hoodie with a unique street-style print.",
+        "price": 65.00,
+        "stock": true,
+        "image": "./images/product-5.jpeg",
+        "category": "jackets"
+    },
+    {
+        "id": 6,
+        "brand": "Urban Style",
+        "title": "Casual Cargo Pants",
+        "description": "Functional cargo pants with multiple pockets and a relaxed fit.",
+        "price": 49.99,
+        "stock": true,
+        "image": "./images/product-6.jpeg",
+        "category": "T-shirts"
+    },
+    {
+        "id": 7,
+        "brand": "Polo Club",
+        "title": "Striped Cotton Shirt",
+        "description": "Formal yet casual striped shirt, ideal for office or outings.",
+        "price": 39.99,
+        "stock": true,
+        "image": "./images/product-7.jpeg",
+        "category": "T-shirts"
+    },
+    {
+        "id": 8,
+        "brand": "Denim Co",
+        "title": "Ripped Blue Jeans",
+        "description": "Trendy ripped jeans with a modern cut and durable stitching.",
+        "price": 62.50,
+        "stock": false,
+        "image": "./images/product-8.jpeg",
+        "category": "T-shirts"
+    },
+    {
+        "id": 9,
+        "brand": "Slim Fit",
+        "title": "Beige Chinos",
+        "description": "Smart casual beige chinos perfect for pairing with any shirt.",
+        "price": 42.00,
+        "stock": true,
+        "image": "./images/product-9.jpeg",
+        "category": "T-shirts"
+    },
+    {
+        "id": 10,
+        "brand": "Street Vibes",
+        "title": "Graphic Print Tee",
+        "description": "Bold graphic tee made from 100% organic cotton.",
+        "price": 24.99,
+        "stock": true,
+        "image": "./images/product-10.jpeg",
+        "category": "T-shirts"
+    },
+    {
+        "id": 11,
+        "brand": "Urban Style",
+        "title": "Summer Floral Dress",
+        "description": "Lightweight floral dress, perfect for summer breezes.",
+        "price": 35.99,
+        "stock": true,
+        "image": "./images/product-11.jpeg",
+        "category": "Dresses"
+    },
+    {
+        "id": 12,
+        "brand": "Polo Club",
+        "title": "Classic V-Neck Sweater",
+        "description": "Soft knit v-neck sweater available in neutral colors.",
+        "price": 59.99,
+        "stock": true,
+        "image": "./images/product-12.jpeg",
+        "category": "jackets"
+    },
+    {
+        "id": 13,
+        "brand": "Denim Co",
+        "title": "Black Denim Skirt",
+        "description": "Chic black denim skirt with button details.",
+        "price": 32.50,
+        "stock": true,
+        "image": "./images/product-13.jpeg",
+        "category": "Dresses"
+    },
+    {
+        "id": 14,
+        "brand": "Slim Fit",
+        "title": "Formal Blazer",
+        "description": "Sharp looking blazer suitable for business meetings.",
+        "price": 120.00,
+        "stock": true,
+        "image": "./images/product-14.jpeg",
+        "category": "jackets"
+    },
+    {
+        "id": 15,
+        "brand": "Street Vibes",
+        "title": "Bomber Jacket",
+        "description": "Classic bomber jacket with a modern urban twist.",
+        "price": 75.00,
+        "stock": true,
+        "image": "./images/product-15.jpeg",
+        "category": "jackets"
+    },
+    {
+        "id": 16,
+        "brand": "Urban Style",
+        "title": "Active Running Shorts",
+        "description": "Breathable shorts designed for high-performance activities.",
+        "price": 22.99,
+        "stock": true,
+        "image": "./images/product-16.jpeg",
+        "category": "T-shirts"
+    },
+    {
+        "id": 17,
+        "brand": "Polo Club",
+        "title": "Leather Belt",
+        "description": "Genuine leather belt with a classic metal buckle.",
+        "price": 29.99,
+        "stock": true,
+        "image": "./images/product-17.jpeg",
+        "category": "T-shirts"
+    },
+    {
+        "id": 18,
+        "brand": "Denim Co",
+        "title": "Chambray Shirt",
+        "description": "Lightweight denim-look shirt for a casual style.",
+        "price": 44.99,
+        "stock": true,
+        "image": "./images/product-18.jpeg",
+        "category": "T-shirts"
+    },
+    {
+        "id": 19,
+        "brand": "Slim Fit",
+        "title": "Fitted Turtleneck",
+        "description": "Cozy turtleneck that fits perfectly under coats.",
+        "price": 38.00,
+        "stock": true,
+        "image": "./images/product-1.jpeg",
+        "category": "T-shirts"
+    },
+    {
+        "id": 20,
+        "brand": "Street Vibes",
+        "title": "Camo Cargo Pants",
+        "description": "Streetwear essential camo pants with drawstring waist.",
+        "price": 54.99,
+        "stock": true,
+        "image": "./images/product-2.jpeg",
+        "category": "T-shirts"
+    },
+    {
+        "id": 21,
+        "brand": "Urban Style",
+        "title": "Basic Grey Hoodie",
+        "description": "Essential grey hoodie for layering or lounging.",
+        "price": 39.99,
+        "stock": true,
+        "image": "./images/product-3.jpeg",
+        "category": "jackets"
+    },
+    {
+        "id": 22,
+        "brand": "Polo Club",
+        "title": "Sport Cap",
+        "description": "Adjustable sports cap with embroidered logo.",
+        "price": 19.99,
+        "stock": true,
+        "image": "./images/product-4.jpeg",
+        "category": "T-shirts"
+    },
+    {
+        "id": 23,
+        "brand": "Denim Co",
+        "title": "Sherpa Lined Jacket",
+        "description": "Warm denim jacket lined with soft sherpa material.",
+        "price": 95.00,
+        "stock": false,
+        "image": "./images/product-5.jpeg",
+        "category": "jackets"
+    },
+    {
+        "id": 24,
+        "brand": "Slim Fit",
+        "title": "Tailored Trousers",
+        "description": "Professionally tailored trousers for a sleek silhouette.",
+        "price": 60.00,
+        "stock": true,
+        "image": "./images/product-6.jpeg",
+        "category": "T-shirts"
+    },
+    {
+        "id": 25,
+        "brand": "Street Vibes",
+        "title": "High Top Sneakers",
+        "description": "Canvas high top sneakers for everyday urban use.",
+        "price": 49.99,
+        "stock": true,
+        "image": "./images/product-7.jpeg",
+        "category": "T-shirts"
+    },
+    {
+        "id": 26,
+        "brand": "Urban Style",
+        "title": "Puffer Vest",
+        "description": "Insulated vest to keep you warm during transitions.",
+        "price": 55.00,
+        "stock": true,
+        "image": "./images/product-8.jpeg",
+        "category": "jackets"
+    },
+    {
+        "id": 27,
+        "brand": "Polo Club",
+        "title": "Knitted Scarf",
+        "description": "Warm knitted scarf to accessorize your winter look.",
+        "price": 25.00,
+        "stock": true,
+        "image": "./images/product-9.jpeg",
+        "category": "jackets"
+    },
+    {
+        "id": 28,
+        "brand": "Denim Co",
+        "title": "Overall Shorts",
+        "description": "Playful denim overall shorts with adjustable straps.",
+        "price": 45.99,
+        "stock": true,
+        "image": "./images/product-10.jpeg",
+        "category": "Dresses"
+    },
+    {
+        "id": 29,
+        "brand": "Slim Fit",
+        "title": "Oxford Shirt",
+        "description": "Crisp white Oxford shirt, a wardrobe staple.",
+        "price": 49.99,
+        "stock": true,
+        "image": "./images/product-11.jpeg",
+        "category": "T-shirts"
+    },
+    {
+        "id": 30,
+        "brand": "Street Vibes",
+        "title": "Track Jacket",
+        "description": "Retro style track jacket with side stripes.",
+        "price": 59.99,
+        "stock": true,
+        "image": "./images/product-12.jpeg",
+        "category": "jackets"
+    },
+    {
+        "id": 31,
+        "brand": "Urban Style",
+        "title": "Long Sleeve Henley",
+        "description": "Casual long sleeve Henley shirt with button placket.",
+        "price": 32.99,
+        "stock": true,
+        "image": "./images/product-13.jpeg",
+        "category": "T-shirts"
+    },
+    {
+        "id": 32,
+        "brand": "Polo Club",
+        "title": "Weekend Duffle Bag",
+        "description": "Stylish canvas duffle bag for short trips.",
+        "price": 85.00,
+        "stock": true,
+        "image": "./images/product-14.jpeg",
+        "category": "T-shirts"
+    }
+]

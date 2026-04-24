@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clothify Shop</title>
+    <!-- Css  -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="header_all">
+            <div class="Title">
+                <div class="filters_menu">
+                    <span></span><span></span><span></span>
+                </div>
+                <h1>
+                    Clothify
+                </h1>
+            </div>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" color="#78808c"
+                class="cart2">
+                <path fill="currentColor"
+                    d="M7 22q-.825 0-1.412-.587T5 20t.588-1.412T7 18t1.413.588T9 20t-.587 1.413T7 22m10 0q-.825 0-1.412-.587T15 20t.588-1.412T17 18t1.413.588T19 20t-.587 1.413T17 22M6.15 6l2.4 5h7l2.75-5zM5.2 4h16.5l-4.975 9H8.1L7 15h12v2H3.625L6.6 11.6L3 4H1V2h3.25zm3.35 7h7z" />
+            </svg>
+            <ul class="catagory">
+                <li class="active" onclick="filterByCategory('All products')">All products</li>
+                <li onclick="filterByCategory('T-shirts')">T-Shirts</li>
+                <li onclick="filterByCategory('Dresses')">Dresses</li>
+                <li onclick="filterByCategory('jackets')">Jackets</li>
+            </ul>
+            <div class="search_cart">
+                <div>
+                    <svg xmlns="http://www.w3.org/2000/svg" color="#bbc0c9" width="24" height="24"
+                        viewBox="0 0 24 24"><!-- Icon from Material Symbols by Google - https://github.com/google/material-design-icons/blob/master/LICENSE -->
+                        <path fill="currentColor"
+                            d="M9.5 16q-2.725 0-4.612-1.888T3 9.5t1.888-4.612T9.5 3t4.613 1.888T16 9.5q0 1.1-.35 2.075T14.7 13.3l5.6 5.6q.275.275.275.7t-.275.7t-.7.275t-.7-.275l-5.6-5.6q-.75.6-1.725.95T9.5 16m0-2q1.875 0 3.188-1.312T14 9.5t-1.312-3.187T9.5 5T6.313 6.313T5 9.5t1.313 3.188T9.5 14" />
+                    </svg>
+                    <input type="text" placeholder="Search products..." id="search"/>
+                </div>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" color="#78808c" viewBox="0 0 24 24"
+                    class="cart1">
+                    <path fill="currentColor"
+                        d="M7 22q-.825 0-1.412-.587T5 20t.588-1.412T7 18t1.413.588T9 20t-.587 1.413T7 22m10 0q-.825 0-1.412-.587T15 20t.588-1.412T17 18t1.413.588T19 20t-.587 1.413T17 22M6.15 6l2.4 5h7l2.75-5zM5.2 4h16.5l-4.975 9H8.1L7 15h12v2H3.625L6.6 11.6L3 4H1V2h3.25zm3.35 7h7z" />
+                </svg>
+            </div>
+        </div>
+        <div id="nav-menu">
+            <ul class="catagory">
+                <li class="active" onclick="filterByCategory('All products')">All products</li>
+                <li onclick="filterByCategory('T-shirts')">T-Shirts</li>
+                <li onclick="filterByCategory('Dresses')">Dresses</li>
+                <li onclick="filterByCategory('jackets')">Jackets</li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <aside class="fillter">
+            <div class="header">
+                <h3>Filter</h3>
+                <span>
+                    <p style="color: var(--main-color);">clear all</p>
+                </span>
+            </div>
+
+            <h3>Category</h3>
+
+            <div>
+                <input type="checkbox" id="tshirts" />
+                <label for="tshirts">T-shirts</label>
+            </div>
+            <div>
+                <input type="checkbox" id="dresses" />
+                <label for="dresses">Dresses</label>
+            </div>
+            <div>
+                <input type="checkbox" id="jackets" />
+                <label for="jackets">jackets</label>
+            </div>
+            <hr />
+
+            <div>
+                <h3>Price range</h3>
+                <label for="min">min</label><br />
+                <input type="number" id="min" min="0" max="500" /><br /><br />
+                <label for="max">max</label><br />
+                <input type="number" id="max" min="0" max="500" /><br />
+                <p>$0-$500</p>
+                <hr />
+            </div>
+
+            <div>
+                <h3>Brand</h3>
+                <div>
+                    <input type="checkbox" id="urbanStyle" />
+                    <label for="urbanStyle">Urban Style</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="poloClub" />
+                    <label for="poloClub">Polo Club</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="denimCo" />
+                    <label for="denimCo">Denim Co</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="slimFit" />
+                    <label for="slimFit">Slim Fit</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="street" />
+                    <label for="street">Street Vibes</label>
+                </div>
+            </div>
+        </aside>
+        <div class="products-container">
+
+            <div class="products-header">
+                <!-- Title Tab -->
+                <h1>All Products</h1>
+                <!-- number of products -->
+                <p>Showing <span id="product_num">8</span> products</p>
+            </div>
+            <!-- products -->
+            <div class="products">
+            </div>
+            <section class="review">
+                
+            </section>
+    </main>
+
+    <footer>
+        &copy; 2024 Clothify Shop. All rights reserved.
+    </footer>
+
+    <script src="javascript.js"></script>
+</body>
+
+</html>
